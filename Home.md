@@ -79,21 +79,17 @@ The platform supports full-featured development and coding environments for thos
 - **[Partner program](partner-program.md)** - Join as an expert, or get help from our network of experts
 - **[Affiliate program](affiliate-program.md)** - Receive a 20% commission on the first 12 payments
 
-### 📱 Social & Updates
-
-- **[Follow on X](https://twitter.com/codinit)** - Follow us on Twitter for the latest updates and announcements
-- **[Product Hunt](https://producthunt.com/codinit)** - Upvote on our product launches
-
 ---
 
 ## Support
 
 Need help? Check out our comprehensive documentation above or reach out to our support team.
 
-- 📧 **Email Support**: [support@codinit.com](mailto:support@codinit.com)
-- 💬 **Community Forum**: [community.codinit.com](https://community.codinit.com)
+- 📧 **Email Support**: [support@codinit.dev](mailto:gerome.e24@gmail.com)
 - 📖 **Knowledge Base**: Browse our extensive documentation library
 - 🎥 **Video Tutorials**: Step-by-step visual guides
+
+- Learn more at https://docs.codinit.dev 
 
 ---
 
